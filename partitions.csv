@@ -1,0 +1,8 @@
+# ESP-Voice-Control partition table
+# Flash size: 8 MB (set CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y in menuconfig)
+#
+# Name,     Type,  SubType,  Offset,    Size,    Flags
+nvs,        data,  nvs,      0x9000,    0x6000,
+phy_init,   data,  phy,      0xF000,    0x1000,
+factory,    app,   factory,  0x10000,   0x300000,
+model,      data,  spiffs,   0x310000,  0x4F0000,
